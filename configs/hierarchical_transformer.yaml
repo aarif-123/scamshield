@@ -1,0 +1,8 @@
+hierarchical_transformer:
+  model_type: hierarchical_transformer
+  input_size: 100
+  hidden_size: 256
+  num_layers: 4
+  num_heads: 8
+  dropout: 0.5
+  hierarchy_levels: 2

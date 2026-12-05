@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Experiment artifacts
+mlruns/
+mlartifacts/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Datasets
+data/raw/
+data/interim/
+data/processed/
+
+# DVC local cache
+.dvc/cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db

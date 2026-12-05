@@ -1,0 +1,30 @@
+
+experiment:
+  name: ScamShield-Architecture-Experiments
+  run_name: GRU-Baseline-v0
+
+dataset:
+  name: ICFD-31k
+  version: icfd31k-v0
+  split_strategy: conversation_level
+
+model:
+  architecture: GRU
+  input_size: 128
+  hidden_size: 128
+  num_layers: 1
+  dropout: 0.2
+
+training:
+  epochs: 20
+  batch_size: 32
+  learning_rate: 0.001
+  optimizer: Adam
+  random_seed: 42
+
+evaluation:
+  metrics:
+    - precision
+    - recall
+    - f1
+    - pr_auc
